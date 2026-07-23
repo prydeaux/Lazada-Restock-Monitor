@@ -37,3 +37,4 @@ if available:
     send(f"🎉 Pokémon item appears to be back in stock!\n{URL}")
 else:
     print("Still sold out.")
+send("✅ GitHub Actions test successful!")
