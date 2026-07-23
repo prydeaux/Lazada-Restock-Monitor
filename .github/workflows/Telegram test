@@ -1,0 +1,5 @@
+- name: Test Telegram
+  run: python test_telegram.py
+  env:
+    BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+    CHAT_ID: ${{ secrets.CHAT_ID }}
